@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T07:53:59.432509+00:00",
-  "asof": "2026-11-27",
+  "generatedAt": "2026-12-01T09:15:44.841447+00:00",
+  "asof": "2026-11-30",
   "carteira_total": 450000.0,
   "caixa": 90000.0,
   "brasil": 300000.0,
@@ -15,7 +15,7 @@
     "alvo_sp": 0.25
   },
   "brasil_signal": {
-    "score": 6.06,
+    "score": 5.92,
     "conf": "ALTA",
     "label": "NEUTRO",
     "cor": "#b07d0a",
@@ -72,14 +72,14 @@
         "items": [
           {
             "key": "breadth",
-            "score": 5.052,
-            "read": "50% composto — abaixo do meio",
+            "score": 4.114667,
+            "read": "57% composto — neutro",
             "weight": 0.1
           },
           {
             "key": "mm200",
-            "score": 4.877333,
-            "read": "43% > MM200 — abaixo da média",
+            "score": 3.824,
+            "read": "51% > MM200 — neutro",
             "weight": 0.04
           }
         ]
@@ -157,19 +157,19 @@
     }
   },
   "decision": {
-    "tranche": 14300.0,
-    "piso": 0.06883518518518518,
+    "tranche": 13200.0,
+    "piso": 0.0719851851851852,
     "cashpct": 0.2,
-    "gap": 0.13116481481481485,
-    "want": 59000.0,
-    "aloc_brasil": 14300.0,
+    "gap": 0.1280148148148148,
+    "want": 57600.0,
+    "aloc_brasil": 13200.0,
     "aloc_sp": 0.0,
     "rodadas": 1,
-    "base": 0.06364999999999998,
+    "base": 0.0668,
     "res_brasil": 0.0,
     "res_sp": 0.005185185185185189,
-    "tgt_brasil": 0.6983736111111111,
-    "tgt_sp": 0.2327912037037037,
+    "tgt_brasil": 0.6960111111111111,
+    "tgt_sp": 0.2320037037037037,
     "cur_brasil": 0.6666666666666666,
     "cur_sp": 0.13333333333333333,
     "desc": "caixa-alvo 7% · deploy roteado p/ o mercado barato e abaixo do alvo (mercado caro é vetado mesmo se sub-alocado)"
@@ -206,8 +206,8 @@
       "real_cdi": 8.844999999999999,
       "ibov_dd": -14.693375807755405,
       "fund_dd": -13.708433572871503,
-      "breadth_pct": 49.61,
-      "mm200_pct": 43.419999999999995,
+      "breadth_pct": 56.64,
+      "mm200_pct": 51.32,
       "fg": 10.8,
       "ibov": 178348.0,
       "regime": "neutral",
