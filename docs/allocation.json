@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T21:17:05.576756+00:00",
-  "asof": "2026-12-03",
+  "generatedAt": "2026-12-04T22:51:38.898620+00:00",
+  "asof": "2026-12-04",
   "carteira_total": 450000.0,
   "caixa": 90000.0,
   "brasil": 300000.0,
@@ -15,7 +15,7 @@
     "alvo_sp": 0.25
   },
   "brasil_signal": {
-    "score": 6.55,
+    "score": 6.59,
     "conf": "ALTA",
     "label": "BOM",
     "cor": "#1a7a52",
@@ -26,8 +26,8 @@
         "items": [
           {
             "key": "erp",
-            "score": null,
-            "read": "ERP n/d",
+            "score": 6.342707,
+            "read": "ERP real +0.1pp — bolsa levem. acima",
             "weight": 0.22
           },
           {
@@ -55,8 +55,8 @@
         "items": [
           {
             "key": "ibov_dd",
-            "score": 5.456869,
-            "read": "-18.3% — correção relevante",
+            "score": 5.510057,
+            "read": "-18.6% — correção relevante",
             "weight": 0.12
           },
           {
@@ -72,14 +72,14 @@
         "items": [
           {
             "key": "breadth",
-            "score": 7.896667,
-            "read": "31% composto — boa oportunidade",
+            "score": 8.507,
+            "read": "27% composto — boa oportunidade",
             "weight": 0.1
           },
           {
             "key": "mm200",
-            "score": 6.806667,
-            "read": "29% > MM200 — fraqueza técnica",
+            "score": 7.1416,
+            "read": "26% > MM200 — fraqueza técnica",
             "weight": 0.04
           }
         ]
@@ -98,10 +98,10 @@
     }
   },
   "sp_signal": {
-    "score": 3.29,
+    "score": 3.8,
     "conf": "BAIXA",
-    "label": "HOLD",
-    "cor": "#b4322a",
+    "label": "CAUTELOSO",
+    "cor": "#c2541f",
     "groups": {
       "Valuation": {
         "weight": 0.6444,
@@ -137,8 +137,8 @@
         "items": [
           {
             "key": "sp_dd",
-            "score": 2.275,
-            "read": "-5.4% — recuo pequeno",
+            "score": 2.8,
+            "read": "-6.8% — recuo pequeno",
             "weight": 0.2
           }
         ]
@@ -148,8 +148,8 @@
         "items": [
           {
             "key": "fg",
-            "score": 5.8,
-            "read": "47/100 — leve medo",
+            "score": 6.5,
+            "read": "40/100 — leve medo",
             "weight": 0.1556
           }
         ]
@@ -157,28 +157,28 @@
     }
   },
   "decision": {
-    "tranche": 14400.0,
-    "piso": 0.06831018518518517,
+    "tranche": 17000.0,
+    "piso": 0.06079907407407407,
     "cashpct": 0.2,
-    "gap": 0.13168981481481484,
-    "want": 59300.0,
-    "aloc_brasil": 14400.0,
+    "gap": 0.13920092592592595,
+    "want": 62600.0,
+    "aloc_brasil": 17000.0,
     "aloc_sp": 0.0,
     "rodadas": 1,
-    "base": 0.05262499999999998,
+    "base": 0.05172499999999999,
     "res_brasil": 0.0,
-    "res_sp": 0.015685185185185187,
-    "tgt_brasil": 0.6987673611111112,
-    "tgt_sp": 0.2329224537037037,
+    "res_sp": 0.009074074074074076,
+    "tgt_brasil": 0.7044006944444444,
+    "tgt_sp": 0.2348002314814815,
     "cur_brasil": 0.6666666666666666,
     "cur_sp": 0.13333333333333333,
-    "desc": "caixa-alvo 7% · deploy roteado p/ o mercado barato e abaixo do alvo (mercado caro é vetado mesmo se sub-alocado)"
+    "desc": "caixa-alvo 6% · deploy roteado p/ o mercado barato e abaixo do alvo (mercado caro é vetado mesmo se sub-alocado)"
   },
   "inputs": {
     "br_src": {
       "pl": "manual (override)",
       "dy": "manual (override)",
-      "selic": "indisponível",
+      "selic": "BCB SGS 432",
       "ipca": "BCB SGS 13522",
       "ibov_dd": "ibov_price.json",
       "fund_dd": "planilha",
@@ -201,15 +201,15 @@
       "pl": 11.15,
       "ey": 8.968609865470851,
       "dy": 4.83,
-      "selic": null,
+      "selic": 13.75,
       "ipca": 4.63,
-      "real_cdi": null,
-      "ibov_dd": -18.284344253277663,
+      "real_cdi": 8.844999999999999,
+      "ibov_dd": -18.55028292365605,
       "fund_dd": -13.708433572871503,
-      "breadth_pct": 31.119999999999997,
-      "mm200_pct": 28.95,
+      "breadth_pct": 27.43,
+      "mm200_pct": 26.32,
       "fg": 10.8,
-      "ibov": 170840.47,
+      "ibov": 170284.48,
       "regime": "bear",
       "pl_src": "manual (override)",
       "fund_dd_src": "planilha",
@@ -223,21 +223,21 @@
       "cape": null,
       "ey": null,
       "dy": null,
-      "real_us": 2.88,
-      "sp_dd": -5.4,
-      "fg": 47,
+      "real_us": 2.95,
+      "sp_dd": -6.8,
+      "fg": 40,
       "fed": 3.89,
       "us_cpi": 4.08,
-      "infl_exp": 2.16,
-      "carry": null,
-      "sp_cur": 7405.98,
+      "infl_exp": 2.11,
+      "carry": 9.86,
+      "sp_cur": 7297.07,
       "sp_ath": 7829.1
     }
   },
   "carry": {
-    "selic": null,
+    "selic": 13.75,
     "fed": 3.89,
-    "diff": null,
+    "diff": 9.86,
     "nota": "Carry do hedge do SPXR11 ≈ Selic − Fed. Em BRL, SPXR11 ≈ retorno do S&P (USD) + carry. Vs CDI o carry quase se anula (excesso ≈ S&P USD − Fed), por isso não entra no score — é exibido como contexto da posição."
   },
   "weights": {
@@ -298,8 +298,8 @@
   },
   "decay_flags": [
     {
-      "level": "baixo",
-      "msg": "Ártica: alfa 60m vs IBOV +1.7pp — positivo mas fino; acompanhar. (vs CDI +0.5pp — ciclo de juros, não skill)"
+      "level": "ok",
+      "msg": "Sem alertas de erosão de alfa."
     }
   ]
 }
