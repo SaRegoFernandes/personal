@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:44:06.098223+00:00",
+  "generatedAt": "2026-12-09T06:09:14.514576+00:00",
   "asof": "2026-12-08",
   "carteira_total": 450000.0,
   "caixa": 90000.0,
@@ -55,7 +55,7 @@
         "items": [
           {
             "key": "ibov_dd",
-            "score": 5.754792,
+            "score": 5.754809,
             "read": "-19.8% — correção relevante",
             "weight": 0.12
           },
@@ -204,12 +204,12 @@
       "selic": 13.75,
       "ipca": 4.63,
       "real_cdi": 8.844999999999999,
-      "ibov_dd": -19.773962413962987,
+      "ibov_dd": -19.77404372760885,
       "fund_dd": -13.708433572871503,
       "breadth_pct": 21.25,
       "mm200_pct": 23.68,
       "fg": 10.8,
-      "ibov": 167726.17,
+      "ibov": 167726.0,
       "regime": "bear",
       "pl_src": "manual (override)",
       "fund_dd_src": "planilha",
@@ -298,8 +298,8 @@
   },
   "decay_flags": [
     {
-      "level": "baixo",
-      "msg": "Ártica: alfa 60m vs IBOV +1.6pp — positivo mas fino; acompanhar. (vs CDI -1.1pp — ciclo de juros, não skill)"
+      "level": "ok",
+      "msg": "Sem alertas de erosão de alfa."
     }
   ]
 }
