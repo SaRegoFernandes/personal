@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:06:45.141860+00:00",
+  "generatedAt": "2026-12-10T04:14:29.398089+00:00",
   "anchorDate": "2026-12-07",
   "ibov": {
     "cagr12": 7.270317982580332,
@@ -40,79 +40,79 @@
     "source": "DIVO11.SA"
   },
   "ntnb": {
-    "ntnb_rate_long": 7.3609,
-    "ntnb_rate_mid": 7.4511,
-    "ntnb_fetched_at": "2026-12-09T06:01:05.754764+00:00",
+    "ntnb_rate_long": 7.322,
+    "ntnb_rate_mid": 7.4639,
+    "ntnb_fetched_at": "2026-12-10T04:06:14.051789+00:00",
     "ntnb_titles": [
       {
         "nome": "NTN-B",
         "vencimento": "2027-05-15",
-        "taxa": 3.235
+        "taxa": 3.2313
       },
       {
         "nome": "NTN-B",
         "vencimento": "2028-08-15",
-        "taxa": 7.0341
+        "taxa": 7.04
       },
       {
         "nome": "NTN-B",
         "vencimento": "2029-05-15",
-        "taxa": 7.2136
+        "taxa": 7.1802
       },
       {
         "nome": "NTN-B",
         "vencimento": "2030-08-15",
-        "taxa": 7.382
+        "taxa": 7.3848
       },
       {
         "nome": "NTN-B",
         "vencimento": "2031-05-15",
-        "taxa": 7.4511
+        "taxa": 7.4639
       },
       {
         "nome": "NTN-B",
         "vencimento": "2032-08-15",
-        "taxa": 7.5303
+        "taxa": 7.52
       },
       {
         "nome": "NTN-B",
         "vencimento": "2033-05-15",
-        "taxa": 7.5378
+        "taxa": 7.5155
       },
       {
         "nome": "NTN-B",
         "vencimento": "2035-05-15",
-        "taxa": 7.5432
+        "taxa": 7.5
       },
       {
         "nome": "NTN-B",
         "vencimento": "2037-05-15",
-        "taxa": 7.4199
+        "taxa": 7.4
       },
       {
         "nome": "NTN-B",
         "vencimento": "2040-08-15",
-        "taxa": 7.3397
+        "taxa": 7.3036
       },
       {
         "nome": "NTN-B",
         "vencimento": "2045-05-15",
-        "taxa": 7.3
+        "taxa": 7.2558
       },
       {
         "nome": "NTN-B",
         "vencimento": "2050-08-15",
-        "taxa": 7.3149
+        "taxa": 7.2744
       },
       {
         "nome": "NTN-B",
         "vencimento": "2055-05-15",
-        "taxa": 7.292
+        "taxa": 7.25
       },
       {
         "nome": "NTN-B",
         "vencimento": "2060-08-15",
-        "taxa": 7.3164
+        "taxa": 7.27
       }
     ],
     "ntnb_source": "anbima"
