@@ -1,12 +1,12 @@
 {
   "latest": {
-    "date": "2026-12-10",
-    "breadth_20": 0.5169,
-    "breadth_50": 0.5876,
-    "breadth_200": 0.588,
+    "date": "2026-12-11",
+    "breadth_20": 0.2346,
+    "breadth_50": 0.4274,
+    "breadth_200": 0.534,
     "n_constituents": 503,
     "source": "calculo_proprio",
-    "composite": 0.5772,
+    "composite": 0.4518,
     "regime": "neutral"
   },
   "count": 1
