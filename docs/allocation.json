@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:00:27.142270+00:00",
+  "generatedAt": "2026-12-12T08:57:30.922491+00:00",
   "asof": "2026-12-11",
   "carteira_total": 450000.0,
   "caixa": 90000.0,
@@ -15,19 +15,19 @@
     "alvo_sp": 0.25
   },
   "brasil_signal": {
-    "score": 6.84,
+    "score": 6.87,
     "conf": "ALTA",
     "label": "BOM",
     "cor": "#1a7a52",
-    "regime": "capitulation",
+    "regime": "bear",
     "groups": {
       "Valuation": {
         "weight": 0.52,
         "items": [
           {
             "key": "erp",
-            "score": 6.485207,
-            "read": "ERP real +0.3pp — bolsa levem. acima",
+            "score": 6.755207,
+            "read": "ERP real +0.7pp — bolsa levem. acima",
             "weight": 0.22
           },
           {
@@ -72,14 +72,14 @@
         "items": [
           {
             "key": "breadth",
-            "score": 9.822,
-            "read": "14% composto — extrema oportunidade",
+            "score": 9.638,
+            "read": "16% composto — extrema oportunidade",
             "weight": 0.1
           },
           {
             "key": "mm200",
-            "score": 8.0896,
-            "read": "18% > MM200 — oversold",
+            "score": 7.774,
+            "read": "21% > MM200 — fraqueza técnica",
             "weight": 0.04
           }
         ]
@@ -157,13 +157,13 @@
     }
   },
   "decision": {
-    "tranche": 39800.0,
+    "tranche": 39600.0,
     "piso": 0.05,
     "cashpct": 0.2,
     "gap": 0.15000000000000002,
     "want": 67500.0,
     "aloc_brasil": 20600.0,
-    "aloc_sp": 19200.0,
+    "aloc_sp": 19000.0,
     "rodadas": 1,
     "base": 0.04999999999999999,
     "res_brasil": 0.0,
@@ -179,7 +179,7 @@
       "pl": "manual (override)",
       "dy": "manual (override)",
       "selic": "BCB SGS 432",
-      "ipca": "BCB SGS 13522",
+      "ipca": "data.json (Focus)",
       "ibov_dd": "ibov_price.json",
       "fund_dd": "planilha",
       "breadth": "breadth.json",
@@ -202,15 +202,15 @@
       "ey": 8.968609865470851,
       "dy": 4.83,
       "selic": 13.75,
-      "ipca": 4.82,
-      "real_cdi": 8.655,
+      "ipca": 5.18,
+      "real_cdi": 8.295,
       "ibov_dd": -20.99470504670752,
       "fund_dd": -13.708433572871503,
-      "breadth_pct": 14.280000000000001,
-      "mm200_pct": 18.42,
+      "breadth_pct": 16.12,
+      "mm200_pct": 21.05,
       "fg": 10.8,
       "ibov": 165174.0,
-      "regime": "capitulation",
+      "regime": "bear",
       "pl_src": "manual (override)",
       "fund_dd_src": "planilha",
       "fund_dd_detail": {
