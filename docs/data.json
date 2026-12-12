@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:40:01.771115+00:00",
+  "generatedAt": "2026-12-12T07:57:53.744599+00:00",
   "anchorDate": "2026-12-10",
   "ibov": {
     "cagr12": 4.083316328686792,
@@ -42,7 +42,7 @@
   "ntnb": {
     "ntnb_rate_long": 7.3147,
     "ntnb_rate_mid": 7.47,
-    "ntnb_fetched_at": "2026-12-12T06:32:56.834945+00:00",
+    "ntnb_fetched_at": "2026-12-12T07:49:36.146342+00:00",
     "ntnb_titles": [
       {
         "nome": "NTN-B",
