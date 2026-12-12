@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:57:30.922491+00:00",
+  "generatedAt": "2026-12-12T10:19:13.434798+00:00",
   "asof": "2026-12-11",
   "carteira_total": 450000.0,
   "caixa": 90000.0,
@@ -15,7 +15,7 @@
     "alvo_sp": 0.25
   },
   "brasil_signal": {
-    "score": 6.87,
+    "score": 6.81,
     "conf": "ALTA",
     "label": "BOM",
     "cor": "#1a7a52",
@@ -26,8 +26,8 @@
         "items": [
           {
             "key": "erp",
-            "score": 6.755207,
-            "read": "ERP real +0.7pp — bolsa levem. acima",
+            "score": 6.485207,
+            "read": "ERP real +0.3pp — bolsa levem. acima",
             "weight": 0.22
           },
           {
@@ -157,13 +157,13 @@
     }
   },
   "decision": {
-    "tranche": 39600.0,
+    "tranche": 40000.0,
     "piso": 0.05,
     "cashpct": 0.2,
     "gap": 0.15000000000000002,
     "want": 67500.0,
     "aloc_brasil": 20600.0,
-    "aloc_sp": 19000.0,
+    "aloc_sp": 19400.0,
     "rodadas": 1,
     "base": 0.04999999999999999,
     "res_brasil": 0.0,
@@ -179,7 +179,7 @@
       "pl": "manual (override)",
       "dy": "manual (override)",
       "selic": "BCB SGS 432",
-      "ipca": "data.json (Focus)",
+      "ipca": "BCB SGS 13522",
       "ibov_dd": "ibov_price.json",
       "fund_dd": "planilha",
       "breadth": "breadth.json",
@@ -202,8 +202,8 @@
       "ey": 8.968609865470851,
       "dy": 4.83,
       "selic": 13.75,
-      "ipca": 5.18,
-      "real_cdi": 8.295,
+      "ipca": 4.82,
+      "real_cdi": 8.655,
       "ibov_dd": -20.99470504670752,
       "fund_dd": -13.708433572871503,
       "breadth_pct": 16.12,
