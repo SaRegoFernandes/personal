@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T11:11:40.393829+00:00",
-  "asof": "2026-12-10",
+  "generatedAt": "2026-12-12T06:43:01.887697+00:00",
+  "asof": "2026-12-11",
   "carteira_total": 450000.0,
   "caixa": 90000.0,
   "brasil": 300000.0,
@@ -15,7 +15,7 @@
     "alvo_sp": 0.25
   },
   "brasil_signal": {
-    "score": 6.81,
+    "score": 6.84,
     "conf": "ALTA",
     "label": "BOM",
     "cor": "#1a7a52",
@@ -26,8 +26,8 @@
         "items": [
           {
             "key": "erp",
-            "score": 6.342707,
-            "read": "ERP real +0.1pp — bolsa levem. acima",
+            "score": 6.485207,
+            "read": "ERP real +0.3pp — bolsa levem. acima",
             "weight": 0.22
           },
           {
@@ -55,8 +55,8 @@
         "items": [
           {
             "key": "ibov_dd",
-            "score": 5.961441,
-            "read": "-20.8% — correção relevante",
+            "score": 5.998941,
+            "read": "-21.0% — correção relevante",
             "weight": 0.12
           },
           {
@@ -72,7 +72,7 @@
         "items": [
           {
             "key": "breadth",
-            "score": 9.849,
+            "score": 9.822,
             "read": "14% composto — extrema oportunidade",
             "weight": 0.1
           },
@@ -98,7 +98,7 @@
     }
   },
   "sp_signal": {
-    "score": 4.96,
+    "score": 4.91,
     "conf": "BAIXA",
     "label": "CAUTELOSO",
     "cor": "#c2541f",
@@ -137,8 +137,8 @@
         "items": [
           {
             "key": "sp_dd",
-            "score": 4.0,
-            "read": "-10.0% — pullback",
+            "score": 3.9025,
+            "read": "-9.7% — pullback",
             "weight": 0.2
           }
         ]
@@ -157,13 +157,13 @@
     }
   },
   "decision": {
-    "tranche": 41600.0,
+    "tranche": 39800.0,
     "piso": 0.05,
     "cashpct": 0.2,
     "gap": 0.15000000000000002,
     "want": 67500.0,
     "aloc_brasil": 20600.0,
-    "aloc_sp": 21000.0,
+    "aloc_sp": 19200.0,
     "rodadas": 1,
     "base": 0.04999999999999999,
     "res_brasil": 0.0,
@@ -202,14 +202,14 @@
       "ey": 8.968609865470851,
       "dy": 4.83,
       "selic": 13.75,
-      "ipca": 4.63,
-      "real_cdi": 8.844999999999999,
-      "ibov_dd": -20.807205345654744,
+      "ipca": 4.82,
+      "real_cdi": 8.655,
+      "ibov_dd": -20.99470504670752,
       "fund_dd": -13.708433572871503,
-      "breadth_pct": 14.01,
+      "breadth_pct": 14.280000000000001,
       "mm200_pct": 18.42,
       "fg": 10.8,
-      "ibov": 165566.0,
+      "ibov": 165174.0,
       "regime": "capitulation",
       "pl_src": "manual (override)",
       "fund_dd_src": "planilha",
@@ -223,21 +223,21 @@
       "cape": null,
       "ey": null,
       "dy": null,
-      "real_us": 2.81,
-      "sp_dd": -10.0,
+      "real_us": 2.8,
+      "sp_dd": -9.74,
       "fg": 24,
-      "fed": 3.89,
+      "fed": 4.14,
       "us_cpi": 3.73,
-      "infl_exp": 2.13,
-      "carry": 9.86,
-      "sp_cur": 7046.57,
+      "infl_exp": 2.09,
+      "carry": 9.61,
+      "sp_cur": 7066.17,
       "sp_ath": 7829.1
     }
   },
   "carry": {
     "selic": 13.75,
-    "fed": 3.89,
-    "diff": 9.86,
+    "fed": 4.14,
+    "diff": 9.61,
     "nota": "Carry do hedge do SPXR11 ≈ Selic − Fed. Em BRL, SPXR11 ≈ retorno do S&P (USD) + carry. Vs CDI o carry quase se anula (excesso ≈ S&P USD − Fed), por isso não entra no score — é exibido como contexto da posição."
   },
   "weights": {
@@ -299,7 +299,7 @@
   "decay_flags": [
     {
       "level": "baixo",
-      "msg": "Ártica: alfa 60m vs IBOV +1.6pp — positivo mas fino; acompanhar. (vs CDI -1.7pp — ciclo de juros, não skill)"
+      "msg": "Ártica: alfa 60m vs IBOV +1.7pp — positivo mas fino; acompanhar. (vs CDI -2.2pp — ciclo de juros, não skill)"
     }
   ]
 }
