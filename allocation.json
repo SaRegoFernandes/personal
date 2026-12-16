@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:34:38.341960+00:00",
+  "generatedAt": "2026-12-16T06:40:20.586042+00:00",
   "asof": "2026-12-15",
   "carteira_total": 450000.0,
   "caixa": 90000.0,
@@ -98,7 +98,7 @@
     }
   },
   "sp_signal": {
-    "score": 5.19,
+    "score": 5.17,
     "conf": "BAIXA",
     "label": "CAUTELOSO",
     "cor": "#c2541f",
@@ -137,8 +137,8 @@
         "items": [
           {
             "key": "sp_dd",
-            "score": 4.407273,
-            "read": "-11.1% — pullback",
+            "score": 4.287273,
+            "read": "-10.8% — pullback",
             "weight": 0.2
           }
         ]
@@ -148,8 +148,8 @@
         "items": [
           {
             "key": "fg",
-            "score": 8.2,
-            "read": "23/100 — medo alto",
+            "score": 8.3,
+            "read": "22/100 — medo alto",
             "weight": 0.1556
           }
         ]
@@ -157,13 +157,13 @@
     }
   },
   "decision": {
-    "tranche": 47800.0,
+    "tranche": 47300.0,
     "piso": 0.05,
     "cashpct": 0.2,
     "gap": 0.15000000000000002,
     "want": 67500.0,
     "aloc_brasil": 20600.0,
-    "aloc_sp": 27200.0,
+    "aloc_sp": 26700.0,
     "rodadas": 1,
     "base": 0.04999999999999999,
     "res_brasil": 0.0,
@@ -223,14 +223,14 @@
       "cape": null,
       "ey": null,
       "dy": null,
-      "real_us": 2.79,
-      "sp_dd": -11.12,
-      "fg": 23,
+      "real_us": 2.78,
+      "sp_dd": -10.79,
+      "fg": 22,
       "fed": 4.14,
       "us_cpi": 3.73,
-      "infl_exp": 2.08,
+      "infl_exp": 2.07,
       "carry": 9.61,
-      "sp_cur": 6958.14,
+      "sp_cur": 6984.58,
       "sp_ath": 7829.1
     }
   },
@@ -298,8 +298,8 @@
   },
   "decay_flags": [
     {
-      "level": "baixo",
-      "msg": "Ártica: alfa 60m vs IBOV +1.9pp — positivo mas fino; acompanhar. (vs CDI -2.1pp — ciclo de juros, não skill)"
+      "level": "ok",
+      "msg": "Sem alertas de erosão de alfa."
     }
   ]
 }
