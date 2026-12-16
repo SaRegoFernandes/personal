@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:14:02.390679+00:00",
+  "generatedAt": "2026-12-16T09:49:26.190372+00:00",
   "asof": "2026-12-15",
   "carteira_total": 450000.0,
   "caixa": 90000.0,
@@ -15,11 +15,11 @@
     "alvo_sp": 0.25
   },
   "brasil_signal": {
-    "score": 6.82,
+    "score": 6.84,
     "conf": "ALTA",
     "label": "BOM",
     "cor": "#1a7a52",
-    "regime": "bear",
+    "regime": "capitulation",
     "groups": {
       "Valuation": {
         "weight": 0.52,
@@ -72,14 +72,14 @@
         "items": [
           {
             "key": "breadth",
-            "score": 9.572,
-            "read": "17% composto — extrema oportunidade",
+            "score": 9.743,
+            "read": "15% composto — extrema oportunidade",
             "weight": 0.1
           },
           {
             "key": "mm200",
-            "score": 7.774,
-            "read": "21% > MM200 — fraqueza técnica",
+            "score": 7.9312,
+            "read": "20% > MM200 — oversold",
             "weight": 0.04
           }
         ]
@@ -157,13 +157,13 @@
     }
   },
   "decision": {
-    "tranche": 47300.0,
+    "tranche": 47200.0,
     "piso": 0.05,
     "cashpct": 0.2,
     "gap": 0.15000000000000002,
     "want": 67500.0,
     "aloc_brasil": 20600.0,
-    "aloc_sp": 26700.0,
+    "aloc_sp": 26600.0,
     "rodadas": 1,
     "base": 0.04999999999999999,
     "res_brasil": 0.0,
@@ -206,11 +206,11 @@
       "real_cdi": 8.655,
       "ibov_dd": -21.590537961514734,
       "fund_dd": -13.708433572871503,
-      "breadth_pct": 16.78,
-      "mm200_pct": 21.05,
+      "breadth_pct": 15.07,
+      "mm200_pct": 19.74,
       "fg": 10.8,
       "ibov": 163928.31,
-      "regime": "bear",
+      "regime": "capitulation",
       "pl_src": "manual (override)",
       "fund_dd_src": "planilha",
       "fund_dd_detail": {
