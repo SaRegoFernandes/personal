@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:24:08.036683+00:00",
+  "generatedAt": "2026-12-17T23:14:16.193066+00:00",
   "asof": "2026-12-17",
   "carteira_total": 450000.0,
   "caixa": 90000.0,
@@ -55,7 +55,7 @@
         "items": [
           {
             "key": "ibov_dd",
-            "score": 6.014681,
+            "score": 6.010901,
             "read": "-21.1% — correção relevante",
             "weight": 0.12
           },
@@ -204,12 +204,12 @@
       "selic": 13.75,
       "ipca": 4.82,
       "real_cdi": 8.655,
-      "ibov_dd": -21.0880865942497,
+      "ibov_dd": -21.065404870209072,
       "fund_dd": -13.708433572871503,
       "breadth_pct": 20.86,
       "mm200_pct": 22.37,
       "fg": 10.8,
-      "ibov": 164978.77,
+      "ibov": 165026.19,
       "regime": "bear",
       "pl_src": "manual (override)",
       "fund_dd_src": "planilha",
@@ -228,7 +228,7 @@
       "fg": 32,
       "fed": 4.14,
       "us_cpi": 3.73,
-      "infl_exp": 2.09,
+      "infl_exp": 2.13,
       "carry": 9.61,
       "sp_cur": 7196.6,
       "sp_ath": 7829.1
