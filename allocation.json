@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:53:49.724578+00:00",
+  "generatedAt": "2026-12-17T21:24:08.036683+00:00",
   "asof": "2026-12-17",
   "carteira_total": 450000.0,
   "caixa": 90000.0,
@@ -15,7 +15,7 @@
     "alvo_sp": 0.25
   },
   "brasil_signal": {
-    "score": 6.83,
+    "score": 6.76,
     "conf": "ALTA",
     "label": "BOM",
     "cor": "#1a7a52",
@@ -26,8 +26,8 @@
         "items": [
           {
             "key": "erp",
-            "score": null,
-            "read": "ERP n/d",
+            "score": 6.485207,
+            "read": "ERP real +0.3pp — bolsa levem. acima",
             "weight": 0.22
           },
           {
@@ -55,8 +55,8 @@
         "items": [
           {
             "key": "ibov_dd",
-            "score": 5.999422,
-            "read": "-21.0% — correção relevante",
+            "score": 6.014681,
+            "read": "-21.1% — correção relevante",
             "weight": 0.12
           },
           {
@@ -72,8 +72,8 @@
         "items": [
           {
             "key": "breadth",
-            "score": 9.099,
-            "read": "22% composto — boa oportunidade",
+            "score": 9.164,
+            "read": "21% composto — boa oportunidade",
             "weight": 0.1
           },
           {
@@ -98,7 +98,7 @@
     }
   },
   "sp_signal": {
-    "score": 4.35,
+    "score": 4.32,
     "conf": "BAIXA",
     "label": "CAUTELOSO",
     "cor": "#c2541f",
@@ -137,8 +137,8 @@
         "items": [
           {
             "key": "sp_dd",
-            "score": 3.33625,
-            "read": "-8.2% — pullback",
+            "score": 3.28,
+            "read": "-8.1% — pullback",
             "weight": 0.2
           }
         ]
@@ -157,19 +157,19 @@
     }
   },
   "decision": {
-    "tranche": 20000.0,
-    "piso": 0.05194444444444444,
+    "tranche": 19800.0,
+    "piso": 0.052333333333333315,
     "cashpct": 0.2,
-    "gap": 0.14805555555555558,
-    "want": 66600.0,
-    "aloc_brasil": 20000.0,
+    "gap": 0.1476666666666667,
+    "want": 66500.0,
+    "aloc_brasil": 19800.0,
     "aloc_sp": 0.0,
     "rodadas": 1,
     "base": 0.04999999999999999,
     "res_brasil": 0.0,
-    "res_sp": 0.001944444444444449,
-    "tgt_brasil": 0.7110416666666667,
-    "tgt_sp": 0.23701388888888889,
+    "res_sp": 0.0023333333333333296,
+    "tgt_brasil": 0.71075,
+    "tgt_sp": 0.23691666666666666,
     "cur_brasil": 0.6666666666666666,
     "cur_sp": 0.13333333333333333,
     "desc": "caixa-alvo 5% · deploy roteado p/ o mercado barato e abaixo do alvo (mercado caro é vetado mesmo se sub-alocado)"
@@ -178,8 +178,8 @@
     "br_src": {
       "pl": "manual (override)",
       "dy": "manual (override)",
-      "selic": "indisponível",
-      "ipca": "data.json (Focus)",
+      "selic": "BCB SGS 432",
+      "ipca": "BCB SGS 13522",
       "ibov_dd": "ibov_price.json",
       "fund_dd": "planilha",
       "breadth": "breadth.json",
@@ -201,15 +201,15 @@
       "pl": 11.15,
       "ey": 8.968609865470851,
       "dy": 4.83,
-      "selic": null,
-      "ipca": 5.2,
-      "real_cdi": null,
-      "ibov_dd": -20.997110973993983,
+      "selic": 13.75,
+      "ipca": 4.82,
+      "real_cdi": 8.655,
+      "ibov_dd": -21.0880865942497,
       "fund_dd": -13.708433572871503,
-      "breadth_pct": 21.51,
+      "breadth_pct": 20.86,
       "mm200_pct": 22.37,
       "fg": 10.8,
-      "ibov": 165168.97,
+      "ibov": 164978.77,
       "regime": "bear",
       "pl_src": "manual (override)",
       "fund_dd_src": "planilha",
@@ -223,21 +223,21 @@
       "cape": null,
       "ey": null,
       "dy": null,
-      "real_us": 2.77,
-      "sp_dd": -8.23,
+      "real_us": 2.81,
+      "sp_dd": -8.08,
       "fg": 32,
       "fed": 4.14,
       "us_cpi": 3.73,
       "infl_exp": 2.09,
-      "carry": null,
-      "sp_cur": 7184.55,
+      "carry": 9.61,
+      "sp_cur": 7196.6,
       "sp_ath": 7829.1
     }
   },
   "carry": {
-    "selic": null,
+    "selic": 13.75,
     "fed": 4.14,
-    "diff": null,
+    "diff": 9.61,
     "nota": "Carry do hedge do SPXR11 ≈ Selic − Fed. Em BRL, SPXR11 ≈ retorno do S&P (USD) + carry. Vs CDI o carry quase se anula (excesso ≈ S&P USD − Fed), por isso não entra no score — é exibido como contexto da posição."
   },
   "weights": {
