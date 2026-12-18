@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T23:14:16.193066+00:00",
-  "asof": "2026-12-17",
+  "generatedAt": "2026-12-18T18:17:25.169522+00:00",
+  "asof": "2026-12-18",
   "carteira_total": 450000.0,
   "caixa": 90000.0,
   "brasil": 300000.0,
@@ -15,7 +15,7 @@
     "alvo_sp": 0.25
   },
   "brasil_signal": {
-    "score": 6.76,
+    "score": 6.79,
     "conf": "ALTA",
     "label": "BOM",
     "cor": "#1a7a52",
@@ -55,7 +55,7 @@
         "items": [
           {
             "key": "ibov_dd",
-            "score": 6.010901,
+            "score": 6.018684,
             "read": "-21.1% — correção relevante",
             "weight": 0.12
           },
@@ -72,8 +72,8 @@
         "items": [
           {
             "key": "breadth",
-            "score": 9.164,
-            "read": "21% composto — boa oportunidade",
+            "score": 9.395,
+            "read": "19% composto — extrema oportunidade",
             "weight": 0.1
           },
           {
@@ -98,7 +98,7 @@
     }
   },
   "sp_signal": {
-    "score": 4.32,
+    "score": 3.78,
     "conf": "BAIXA",
     "label": "CAUTELOSO",
     "cor": "#c2541f",
@@ -137,8 +137,8 @@
         "items": [
           {
             "key": "sp_dd",
-            "score": 3.28,
-            "read": "-8.1% — pullback",
+            "score": 2.83375,
+            "read": "-6.9% — recuo pequeno",
             "weight": 0.2
           }
         ]
@@ -148,8 +148,8 @@
         "items": [
           {
             "key": "fg",
-            "score": 7.3,
-            "read": "32/100 — medo moderado",
+            "score": 6.4,
+            "read": "41/100 — leve medo",
             "weight": 0.1556
           }
         ]
@@ -157,22 +157,22 @@
     }
   },
   "decision": {
-    "tranche": 19800.0,
-    "piso": 0.052333333333333315,
+    "tranche": 17500.0,
+    "piso": 0.05933333333333332,
     "cashpct": 0.2,
-    "gap": 0.1476666666666667,
-    "want": 66500.0,
-    "aloc_brasil": 19800.0,
+    "gap": 0.1406666666666667,
+    "want": 63300.0,
+    "aloc_brasil": 17500.0,
     "aloc_sp": 0.0,
     "rodadas": 1,
     "base": 0.04999999999999999,
     "res_brasil": 0.0,
-    "res_sp": 0.0023333333333333296,
-    "tgt_brasil": 0.71075,
-    "tgt_sp": 0.23691666666666666,
+    "res_sp": 0.009333333333333336,
+    "tgt_brasil": 0.7055,
+    "tgt_sp": 0.23516666666666666,
     "cur_brasil": 0.6666666666666666,
     "cur_sp": 0.13333333333333333,
-    "desc": "caixa-alvo 5% · deploy roteado p/ o mercado barato e abaixo do alvo (mercado caro é vetado mesmo se sub-alocado)"
+    "desc": "caixa-alvo 6% · deploy roteado p/ o mercado barato e abaixo do alvo (mercado caro é vetado mesmo se sub-alocado)"
   },
   "inputs": {
     "br_src": {
@@ -204,12 +204,12 @@
       "selic": 13.75,
       "ipca": 4.82,
       "real_cdi": 8.655,
-      "ibov_dd": -21.065404870209072,
+      "ibov_dd": -21.11210281871362,
       "fund_dd": -13.708433572871503,
-      "breadth_pct": 20.86,
+      "breadth_pct": 18.55,
       "mm200_pct": 22.37,
       "fg": 10.8,
-      "ibov": 165026.19,
+      "ibov": 164928.56,
       "regime": "bear",
       "pl_src": "manual (override)",
       "fund_dd_src": "planilha",
@@ -224,13 +224,13 @@
       "ey": null,
       "dy": null,
       "real_us": 2.81,
-      "sp_dd": -8.08,
-      "fg": 32,
+      "sp_dd": -6.89,
+      "fg": 41,
       "fed": 4.14,
       "us_cpi": 3.73,
       "infl_exp": 2.13,
       "carry": 9.61,
-      "sp_cur": 7196.6,
+      "sp_cur": 7290.05,
       "sp_ath": 7829.1
     }
   },
