@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:15:49.750098+00:00",
+  "generatedAt": "2026-12-19T00:58:21.078614+00:00",
   "asof": "2026-12-18",
   "carteira_total": 450000.0,
   "caixa": 90000.0,
@@ -194,8 +194,8 @@
       "sp_dd": "yfinance ^GSPC + ATH persistido",
       "fg": "CNN",
       "fed": "FRED DFF",
-      "cpi": "indisponível",
-      "infl_exp": "FRED T10YIE"
+      "cpi": "FRED CPIAUCSL (fallback)",
+      "infl_exp": "indisponível"
     },
     "br": {
       "pl": 11.15,
@@ -227,8 +227,8 @@
       "sp_dd": -6.74,
       "fg": 40,
       "fed": 4.14,
-      "us_cpi": null,
-      "infl_exp": 2.14,
+      "us_cpi": 3.73,
+      "infl_exp": null,
       "carry": 9.61,
       "sp_cur": 7301.33,
       "sp_ath": 7829.1
