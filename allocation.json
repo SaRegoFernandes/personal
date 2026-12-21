@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T00:58:21.078614+00:00",
-  "asof": "2026-12-18",
+  "generatedAt": "2026-12-21T21:53:05.588318+00:00",
+  "asof": "2026-12-21",
   "carteira_total": 450000.0,
   "caixa": 90000.0,
   "brasil": 300000.0,
@@ -15,7 +15,7 @@
     "alvo_sp": 0.25
   },
   "brasil_signal": {
-    "score": 6.79,
+    "score": 6.7,
     "conf": "ALTA",
     "label": "BOM",
     "cor": "#1a7a52",
@@ -55,8 +55,8 @@
         "items": [
           {
             "key": "ibov_dd",
-            "score": 6.008093,
-            "read": "-21.0% — correção relevante",
+            "score": 5.787104,
+            "read": "-19.9% — correção relevante",
             "weight": 0.12
           },
           {
@@ -72,14 +72,14 @@
         "items": [
           {
             "key": "breadth",
-            "score": 9.461,
-            "read": "18% composto — extrema oportunidade",
+            "score": 9.046,
+            "read": "22% composto — boa oportunidade",
             "weight": 0.1
           },
           {
             "key": "mm200",
-            "score": 7.6156,
-            "read": "22% > MM200 — fraqueza técnica",
+            "score": 7.1416,
+            "read": "26% > MM200 — fraqueza técnica",
             "weight": 0.04
           }
         ]
@@ -98,7 +98,7 @@
     }
   },
   "sp_signal": {
-    "score": 3.79,
+    "score": 3.68,
     "conf": "BAIXA",
     "label": "CAUTELOSO",
     "cor": "#c2541f",
@@ -137,8 +137,8 @@
         "items": [
           {
             "key": "sp_dd",
-            "score": 2.7775,
-            "read": "-6.7% — recuo pequeno",
+            "score": 2.54875,
+            "read": "-6.1% — recuo pequeno",
             "weight": 0.2
           }
         ]
@@ -157,19 +157,19 @@
     }
   },
   "decision": {
-    "tranche": 17500.0,
-    "piso": 0.05920370370370369,
+    "tranche": 17000.0,
+    "piso": 0.06062962962962962,
     "cashpct": 0.2,
-    "gap": 0.1407962962962963,
-    "want": 63400.0,
-    "aloc_brasil": 17500.0,
+    "gap": 0.1393703703703704,
+    "want": 62700.0,
+    "aloc_brasil": 17000.0,
     "aloc_sp": 0.0,
     "rodadas": 1,
     "base": 0.04999999999999999,
     "res_brasil": 0.0,
-    "res_sp": 0.009203703703703704,
-    "tgt_brasil": 0.7055972222222222,
-    "tgt_sp": 0.2351990740740741,
+    "res_sp": 0.010629629629629628,
+    "tgt_brasil": 0.7045277777777778,
+    "tgt_sp": 0.2348425925925926,
     "cur_brasil": 0.6666666666666666,
     "cur_sp": 0.13333333333333333,
     "desc": "caixa-alvo 6% · deploy roteado p/ o mercado barato e abaixo do alvo (mercado caro é vetado mesmo se sub-alocado)"
@@ -190,12 +190,12 @@
       "pe": "indisponível",
       "cape": "indisponível",
       "dy": "indisponível",
-      "real_us": "indisponível",
+      "real_us": "FRED DFII10 (fallback)",
       "sp_dd": "yfinance ^GSPC + ATH persistido",
       "fg": "CNN",
       "fed": "FRED DFF",
       "cpi": "FRED CPIAUCSL (fallback)",
-      "infl_exp": "indisponível"
+      "infl_exp": "FRED T10YIE"
     },
     "br": {
       "pl": 11.15,
@@ -204,12 +204,12 @@
       "selic": 13.75,
       "ipca": 4.82,
       "real_cdi": 8.655,
-      "ibov_dd": -21.04855859604815,
+      "ibov_dd": -19.935518278829278,
       "fund_dd": -13.708433572871503,
-      "breadth_pct": 17.89,
-      "mm200_pct": 22.37,
+      "breadth_pct": 22.040000000000003,
+      "mm200_pct": 26.32,
       "fg": 10.8,
-      "ibov": 165061.41,
+      "ibov": 167388.41,
       "regime": "bear",
       "pl_src": "manual (override)",
       "fund_dd_src": "planilha",
@@ -223,14 +223,14 @@
       "cape": null,
       "ey": null,
       "dy": null,
-      "real_us": null,
-      "sp_dd": -6.74,
+      "real_us": 2.84,
+      "sp_dd": -6.13,
       "fg": 40,
       "fed": 4.14,
       "us_cpi": 3.73,
-      "infl_exp": null,
+      "infl_exp": 2.14,
       "carry": 9.61,
-      "sp_cur": 7301.33,
+      "sp_cur": 7349.16,
       "sp_ath": 7829.1
     }
   },
@@ -298,8 +298,8 @@
   },
   "decay_flags": [
     {
-      "level": "ok",
-      "msg": "Sem alertas de erosão de alfa."
+      "level": "baixo",
+      "msg": "Ártica: alfa 60m vs IBOV +1.7pp — positivo mas fino; acompanhar. (vs CDI -2.2pp — ciclo de juros, não skill)"
     }
   ]
 }
