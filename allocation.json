@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:02:14.387875+00:00",
+  "generatedAt": "2026-12-22T03:01:30.993089+00:00",
   "asof": "2026-12-21",
   "carteira_total": 450000.0,
   "caixa": 90000.0,
@@ -55,7 +55,7 @@
         "items": [
           {
             "key": "ibov_dd",
-            "score": 5.787104,
+            "score": 5.787143,
             "read": "-19.9% — correção relevante",
             "weight": 0.12
           },
@@ -204,12 +204,12 @@
       "selic": 13.75,
       "ipca": 4.82,
       "real_cdi": 8.655,
-      "ibov_dd": -19.935518278829278,
+      "ibov_dd": -19.935714388210478,
       "fund_dd": -13.708433572871503,
       "breadth_pct": 22.040000000000003,
       "mm200_pct": 26.32,
       "fg": 10.8,
-      "ibov": 167388.41,
+      "ibov": 167388.0,
       "regime": "bear",
       "pl_src": "manual (override)",
       "fund_dd_src": "planilha",
