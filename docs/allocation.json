@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:06:33.221908+00:00",
+  "generatedAt": "2026-12-23T00:11:18.643442+00:00",
   "asof": "2026-12-22",
   "carteira_total": 450000.0,
   "caixa": 90000.0,
@@ -98,7 +98,7 @@
     }
   },
   "sp_signal": {
-    "score": 3.6,
+    "score": 3.53,
     "conf": "BAIXA",
     "label": "CAUTELOSO",
     "cor": "#c2541f",
@@ -137,8 +137,8 @@
         "items": [
           {
             "key": "sp_dd",
-            "score": 2.69875,
-            "read": "-6.5% — recuo pequeno",
+            "score": 2.54875,
+            "read": "-6.1% — recuo pequeno",
             "weight": 0.2
           }
         ]
@@ -157,19 +157,19 @@
     }
   },
   "decision": {
-    "tranche": 16700.0,
-    "piso": 0.061666666666666654,
+    "tranche": 16400.0,
+    "piso": 0.06257407407407406,
     "cashpct": 0.2,
-    "gap": 0.13833333333333336,
-    "want": 62300.0,
-    "aloc_brasil": 16700.0,
+    "gap": 0.13742592592592595,
+    "want": 61800.0,
+    "aloc_brasil": 16400.0,
     "aloc_sp": 0.0,
     "rodadas": 1,
     "base": 0.04999999999999999,
     "res_brasil": 0.0,
-    "res_sp": 0.011666666666666665,
-    "tgt_brasil": 0.70375,
-    "tgt_sp": 0.23458333333333334,
+    "res_sp": 0.012574074074074078,
+    "tgt_brasil": 0.7030694444444444,
+    "tgt_sp": 0.23435648148148147,
     "cur_brasil": 0.6666666666666666,
     "cur_sp": 0.13333333333333333,
     "desc": "caixa-alvo 6% · deploy roteado p/ o mercado barato e abaixo do alvo (mercado caro é vetado mesmo se sub-alocado)"
@@ -224,13 +224,13 @@
       "ey": null,
       "dy": null,
       "real_us": 2.87,
-      "sp_dd": -6.53,
+      "sp_dd": -6.13,
       "fg": 44,
       "fed": 4.14,
       "us_cpi": 3.73,
-      "infl_exp": 2.15,
+      "infl_exp": 2.16,
       "carry": 9.61,
-      "sp_cur": 7318.07,
+      "sp_cur": 7349.16,
       "sp_ath": 7829.1
     }
   },
