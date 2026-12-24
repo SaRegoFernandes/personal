@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:10:53.792231+00:00",
+  "generatedAt": "2026-12-24T23:58:50.508163+00:00",
   "asof": "2026-12-23",
   "carteira_total": 450000.0,
   "caixa": 90000.0,
@@ -15,7 +15,7 @@
     "alvo_sp": 0.25
   },
   "brasil_signal": {
-    "score": 6.76,
+    "score": 6.83,
     "conf": "ALTA",
     "label": "BOM",
     "cor": "#1a7a52",
@@ -26,8 +26,8 @@
         "items": [
           {
             "key": "erp",
-            "score": 6.485207,
-            "read": "ERP real +0.3pp — bolsa levem. acima",
+            "score": null,
+            "read": "ERP n/d",
             "weight": 0.22
           },
           {
@@ -178,7 +178,7 @@
     "br_src": {
       "pl": "manual (override)",
       "dy": "manual (override)",
-      "selic": "BCB SGS 432",
+      "selic": "indisponível",
       "ipca": "BCB SGS 13522",
       "ibov_dd": "ibov_price.json",
       "fund_dd": "planilha",
@@ -201,9 +201,9 @@
       "pl": 11.15,
       "ey": 8.968609865470851,
       "dy": 4.83,
-      "selic": 13.75,
+      "selic": null,
       "ipca": 4.82,
-      "real_cdi": 8.655,
+      "real_cdi": null,
       "ibov_dd": -20.12751892933844,
       "fund_dd": -13.708433572871503,
       "breadth_pct": 19.21,
@@ -229,15 +229,15 @@
       "fed": 4.14,
       "us_cpi": 3.73,
       "infl_exp": 2.17,
-      "carry": 9.61,
+      "carry": null,
       "sp_cur": 7430.93,
       "sp_ath": 7829.1
     }
   },
   "carry": {
-    "selic": 13.75,
+    "selic": null,
     "fed": 4.14,
-    "diff": 9.61,
+    "diff": null,
     "nota": "Carry do hedge do SPXR11 ≈ Selic − Fed. Em BRL, SPXR11 ≈ retorno do S&P (USD) + carry. Vs CDI o carry quase se anula (excesso ≈ S&P USD − Fed), por isso não entra no score — é exibido como contexto da posição."
   },
   "weights": {
