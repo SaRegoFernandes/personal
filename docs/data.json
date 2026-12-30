@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:31:21.334496+00:00",
+  "generatedAt": "2026-12-30T22:58:07.966648+00:00",
   "anchorDate": "2026-12-28",
   "ibov": {
     "cagr12": 3.7728303764536397,
@@ -7,14 +7,14 @@
     "cagr60": 9.754410990204265
   },
   "cdi": {
-    "cagr12": 14.07069976369284,
-    "cagr36": 13.030351743641798,
-    "cagr60": 12.922649625815419
+    "cagr12": 13.983967254072361,
+    "cagr36": 13.025325631045614,
+    "cagr60": 12.918423375471356
   },
   "sp500": {
-    "cagr12": null,
-    "cagr36": null,
-    "cagr60": null
+    "cagr12": 18.9673232976296,
+    "cagr36": 26.758344734847906,
+    "cagr60": 20.1122549703735
   },
   "sp500_usd": {
     "cagr12": 8.2653669806799,
@@ -23,9 +23,9 @@
     "source": "^SP500TR"
   },
   "sp500_dolar": {
-    "cagr12": 11.261160131323766,
-    "cagr36": 23.721239704166173,
-    "cagr60": 10.983588368216136
+    "cagr12": 10.75026863139712,
+    "cagr36": 23.559715298097437,
+    "cagr60": 10.822376968015268
   },
   "smll": {
     "cagr12": -12.288941401245568,
@@ -40,79 +40,79 @@
     "source": "DIVO11.SA"
   },
   "ntnb": {
-    "ntnb_rate_long": 7.2943,
-    "ntnb_rate_mid": 7.16,
-    "ntnb_fetched_at": "2026-12-30T21:31:19.946755+00:00",
+    "ntnb_rate_long": 7.3032,
+    "ntnb_rate_mid": 7.0901,
+    "ntnb_fetched_at": "2026-12-30T22:49:22.670505+00:00",
     "ntnb_titles": [
       {
         "nome": "NTN-B",
         "vencimento": "2027-05-15",
-        "taxa": 2.5411
+        "taxa": 2.5308
       },
       {
         "nome": "NTN-B",
         "vencimento": "2028-08-15",
-        "taxa": 6.6736
+        "taxa": 6.5905
       },
       {
         "nome": "NTN-B",
         "vencimento": "2029-05-15",
-        "taxa": 6.874
+        "taxa": 6.8126
       },
       {
         "nome": "NTN-B",
         "vencimento": "2030-08-15",
-        "taxa": 7.0505
+        "taxa": 6.9705
       },
       {
         "nome": "NTN-B",
         "vencimento": "2031-05-15",
-        "taxa": 7.16
+        "taxa": 7.0901
       },
       {
         "nome": "NTN-B",
         "vencimento": "2032-08-15",
-        "taxa": 7.3284
+        "taxa": 7.2777
       },
       {
         "nome": "NTN-B",
         "vencimento": "2033-05-15",
-        "taxa": 7.3592
-      },
-      {
-        "nome": "NTN-B",
-        "vencimento": "2035-05-15",
-        "taxa": 7.387
-      },
-      {
-        "nome": "NTN-B",
-        "vencimento": "2037-05-15",
-        "taxa": 7.3868
-      },
-      {
-        "nome": "NTN-B",
-        "vencimento": "2040-08-15",
         "taxa": 7.3297
       },
       {
         "nome": "NTN-B",
+        "vencimento": "2035-05-15",
+        "taxa": 7.3739
+      },
+      {
+        "nome": "NTN-B",
+        "vencimento": "2037-05-15",
+        "taxa": 7.386
+      },
+      {
+        "nome": "NTN-B",
+        "vencimento": "2040-08-15",
+        "taxa": 7.3396
+      },
+      {
+        "nome": "NTN-B",
         "vencimento": "2045-05-15",
-        "taxa": 7.28
+        "taxa": 7.29
       },
       {
         "nome": "NTN-B",
         "vencimento": "2050-08-15",
-        "taxa": 7.2511
+        "taxa": 7.2703
       },
       {
         "nome": "NTN-B",
         "vencimento": "2055-05-15",
-        "taxa": 7.2015
+        "taxa": 7.2072
       },
       {
         "nome": "NTN-B",
         "vencimento": "2060-08-15",
-        "taxa": 7.224
+        "taxa": 7.2552
       }
     ],
     "ntnb_source": "anbima"
@@ -329,35 +329,35 @@
     }
   },
   "jensenAlpha": {
-    "22.232.927/0001-90": 17.3612,
-    "17.400.251/0001-66": 19.9612,
-    "18.302.338/0001-63": 2.4734,
-    "37.495.383/0001-26": 2.4459,
-    "42.698.666/0001-05": 6.2485,
-    "24.623.392/0001-03": 8.084,
-    "28.747.685/0001-53": 5.6194,
-    "10.500.884/0001-05": 5.0903,
-    "35.744.790/0001-02": 5.0349,
-    "38.954.217/0001-03": 5.5052,
-    "32.073.525/0001-43": 10.2991,
-    "21.689.246/0001-92": 10.7662,
-    "14.438.229/0001-17": 11.6797,
-    "17.397.315/0001-17": 7.1784,
-    "46.351.969/0001-08": 16.7367,
-    "15.334.585/0001-53": 5.5847,
-    "47.511.351/0001-20": 10.0613,
-    "52.116.227/0001-09": 2.4854,
-    "47.612.105/0001-65": 8.3769,
-    "29.726.133/0001-21": 1.7417,
-    "35.828.684/0001-07": 1.2623,
-    "16.876.874/0001-47": 3.2795,
-    "52.239.457/0001-57": 1.2297,
-    "51.253.495/0001-00": 0.9542,
-    "52.969.671/0001-69": -1.6402,
-    "07.013.315/0001-12": 3.0169,
-    "14.812.722/0001-55": -0.7867,
-    "48.997.077/0001-04": 2.9151,
-    "52.217.086/0001-02": 7.9044
+    "22.232.927/0001-90": 17.3614,
+    "17.400.251/0001-66": 19.9611,
+    "18.302.338/0001-63": 2.4747,
+    "37.495.383/0001-26": 2.4475,
+    "42.698.666/0001-05": 6.2521,
+    "24.623.392/0001-03": 8.0847,
+    "28.747.685/0001-53": 5.6198,
+    "10.500.884/0001-05": 5.0905,
+    "35.744.790/0001-02": 5.0397,
+    "38.954.217/0001-03": 5.505,
+    "32.073.525/0001-43": 10.3003,
+    "21.689.246/0001-92": 10.7697,
+    "14.438.229/0001-17": 11.6806,
+    "17.397.315/0001-17": 7.1809,
+    "46.351.969/0001-08": 16.7406,
+    "15.334.585/0001-53": 5.5851,
+    "47.511.351/0001-20": 10.0643,
+    "52.116.227/0001-09": 2.4898,
+    "47.612.105/0001-65": 8.3809,
+    "29.726.133/0001-21": 1.7458,
+    "35.828.684/0001-07": 1.267,
+    "16.876.874/0001-47": 3.2801,
+    "52.239.457/0001-57": 1.2344,
+    "51.253.495/0001-00": 0.9592,
+    "52.969.671/0001-69": -1.6352,
+    "07.013.315/0001-12": 3.0189,
+    "14.812.722/0001-55": -0.7823,
+    "48.997.077/0001-04": 2.9199,
+    "52.217.086/0001-02": 7.9079
   },
   "funds": [
     {
@@ -380,8 +380,8 @@
       "cagr60": 16.708348420168328,
       "cagrInception": 25.17635150409765,
       "ibovCagrInception": 13.3589,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 9.7543,
+      "alphaVsCdi": 15.422,
       "alphaVsIbov": 11.8175,
       "error": false,
       "alphas": {
@@ -398,16 +398,16 @@
           "inc": 5.5326
         },
         "sp_dolar": {
-          "a12": -21.2046,
-          "a36": -17.6616,
-          "a60": 5.7248,
-          "inc": null
+          "a12": -20.6937,
+          "a36": -17.5001,
+          "a60": 5.886,
+          "inc": -2.8801
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": -28.9108,
+          "a36": -20.6987,
+          "a60": -3.4039,
+          "inc": -3.8701
         },
         "smll": {
           "a12": 2.3455,
@@ -443,8 +443,8 @@
       "cagr60": 18.15618222250506,
       "cagrInception": 27.38101896218257,
       "ibovCagrInception": 9.6743,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 10.0983,
+      "alphaVsCdi": 17.2827,
       "alphaVsIbov": 17.7067,
       "error": false,
       "alphas": {
@@ -461,16 +461,16 @@
           "inc": 10.8658
         },
         "sp_dolar": {
-          "a12": -2.3042,
-          "a36": -15.7657,
-          "a60": 7.1726,
-          "inc": null
+          "a12": -1.7933,
+          "a36": -15.6042,
+          "a60": 7.3338,
+          "inc": 1.8122
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": -10.0104,
+          "a36": -18.8028,
+          "a60": -1.9561,
+          "inc": 1.8293
         },
         "smll": {
           "a12": 21.2459,
@@ -506,8 +506,8 @@
       "cagr60": 11.064854733735041,
       "cagrInception": 11.484905108822051,
       "ibovCagrInception": 5.0233,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 10.1692,
+      "alphaVsCdi": 1.3157,
       "alphaVsIbov": 6.4616,
       "error": false,
       "alphas": {
@@ -524,16 +524,16 @@
           "inc": 12.5358
         },
         "sp_dolar": {
-          "a12": -12.6237,
-          "a36": -7.5027,
-          "a60": 0.0813,
-          "inc": null
+          "a12": -12.1128,
+          "a36": -7.3412,
+          "a60": 0.2425,
+          "inc": 4.198
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": -20.3299,
+          "a36": -10.5398,
+          "a60": -9.0474,
+          "inc": 3.492
         },
         "smll": {
           "a12": 10.9264,
@@ -569,8 +569,8 @@
       "cagr60": 12.275744534856203,
       "cagrInception": 11.711682072322738,
       "ibovCagrInception": 6.1842,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 12.021,
+      "alphaVsCdi": -0.3093,
       "alphaVsIbov": 5.5274,
       "error": false,
       "alphas": {
@@ -587,16 +587,16 @@
           "inc": -0.5284
         },
         "sp_dolar": {
-          "a12": -25.6332,
-          "a36": -13.223,
-          "a60": 1.2922,
-          "inc": null
+          "a12": -25.1223,
+          "a36": -13.0614,
+          "a60": 1.4534,
+          "inc": -1.4832
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": -33.3394,
+          "a36": -16.2601,
+          "a60": -7.8365,
+          "inc": -9.635
         },
         "smll": {
           "a12": -2.0831,
@@ -632,8 +632,8 @@
       "cagr60": null,
       "cagrInception": 17.708479192349834,
       "ibovCagrInception": 9.2573,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 13.1045,
+      "alphaVsCdi": 4.604,
       "alphaVsIbov": 8.4512,
       "error": false,
       "alphas": {
@@ -650,16 +650,16 @@
           "inc": 2.4563
         },
         "sp_dolar": {
-          "a12": -1.391,
-          "a36": -8.8061,
+          "a12": -0.8801,
+          "a36": -8.6445,
           "a60": null,
-          "inc": null
+          "inc": -2.2009
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
+          "a12": -9.0972,
+          "a36": -11.8432,
           "a60": null,
-          "inc": null
+          "inc": -7.2534
         },
         "smll": {
           "a12": 22.1591,
@@ -695,8 +695,8 @@
       "cagr60": 15.275043227887664,
       "cagrInception": 16.408178430364238,
       "ibovCagrInception": 10.872,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 9.3347,
+      "alphaVsCdi": 7.0735,
       "alphaVsIbov": 5.5362,
       "error": false,
       "alphas": {
@@ -713,16 +713,16 @@
           "inc": 7.6248
         },
         "sp_dolar": {
-          "a12": -1.7719,
-          "a36": -12.9902,
-          "a60": 4.2915,
-          "inc": null
+          "a12": -1.261,
+          "a36": -12.8287,
+          "a60": 4.4527,
+          "inc": 1.5586
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": -9.478,
+          "a36": -16.0273,
+          "a60": -4.8372,
+          "inc": -0.2557
         },
         "smll": {
           "a12": 21.7782,
@@ -758,8 +758,8 @@
       "cagr60": 11.201461724255823,
       "cagrInception": 13.561956680697884,
       "ibovCagrInception": 8.8582,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 9.2714,
+      "alphaVsCdi": 4.2906,
       "alphaVsIbov": 4.7037,
       "error": false,
       "alphas": {
@@ -776,16 +776,16 @@
           "inc": -0.1742
         },
         "sp_dolar": {
-          "a12": -15.221,
-          "a36": -8.7883,
-          "a60": 0.2179,
-          "inc": null
+          "a12": -14.7101,
+          "a36": -8.6268,
+          "a60": 0.3791,
+          "inc": -7.186
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": -22.9271,
+          "a36": -11.8254,
+          "a60": -8.9108,
+          "inc": -7.3791
         },
         "smll": {
           "a12": 8.3292,
@@ -821,8 +821,8 @@
       "cagr60": 10.495287871690051,
       "cagrInception": 12.832715550369178,
       "ibovCagrInception": 7.2743,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 9.953,
+      "alphaVsCdi": 2.8797,
       "alphaVsIbov": 5.5584,
       "error": false,
       "alphas": {
@@ -839,16 +839,16 @@
           "inc": -0.4897
         },
         "sp_dolar": {
-          "a12": -21.8318,
-          "a36": -19.5329,
-          "a60": -0.4883,
-          "inc": null
+          "a12": -21.3209,
+          "a36": -19.3714,
+          "a60": -0.3271,
+          "inc": -10.101
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": -29.5379,
+          "a36": -22.57,
+          "a60": -9.617,
+          "inc": -9.5056
         },
         "smll": {
           "a12": 1.7183,
@@ -884,8 +884,8 @@
       "cagr60": 22.297987426802447,
       "cagrInception": 17.77001480140783,
       "ibovCagrInception": 5.8965,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 11.4752,
+      "alphaVsCdi": 6.2948,
       "alphaVsIbov": 11.8736,
       "error": false,
       "alphas": {
@@ -902,16 +902,16 @@
           "inc": -1.2189
         },
         "sp_dolar": {
-          "a12": 7.2363,
-          "a36": 5.3832,
-          "a60": 11.3144,
-          "inc": null
+          "a12": 7.7472,
+          "a36": 5.5448,
+          "a60": 11.4756,
+          "inc": -2.6205
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": -0.4698,
+          "a36": 2.3461,
+          "a60": 2.1857,
+          "inc": -9.7043
         },
         "smll": {
           "a12": 30.7864,
@@ -947,8 +947,8 @@
       "cagr60": 13.861093365015265,
       "cagrInception": 12.922236818341881,
       "ibovCagrInception": 5.8965,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 11.4752,
+      "alphaVsCdi": 1.447,
       "alphaVsIbov": 7.0258,
       "error": false,
       "alphas": {
@@ -965,16 +965,16 @@
           "inc": 0.7385
         },
         "sp_dolar": {
-          "a12": -13.9896,
-          "a36": -9.219,
-          "a60": 2.8775,
-          "inc": null
+          "a12": -13.4787,
+          "a36": -9.0574,
+          "a60": 3.0387,
+          "inc": 1.0757
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": -21.6958,
+          "a36": -12.2561,
+          "a60": -6.2512,
+          "inc": -8.06
         },
         "smll": {
           "a12": 9.5605,
@@ -1010,8 +1010,8 @@
       "cagr60": 16.109240510583756,
       "cagrInception": 19.196318442268947,
       "ibovCagrInception": 7.8966,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 9.633,
+      "alphaVsCdi": 9.5633,
       "alphaVsIbov": 11.2997,
       "error": false,
       "alphas": {
@@ -1028,16 +1028,16 @@
           "inc": 3.3575
         },
         "sp_dolar": {
-          "a12": -1.622,
-          "a36": -10.7551,
-          "a60": 5.1257,
-          "inc": null
+          "a12": -1.1111,
+          "a36": -10.5935,
+          "a60": 5.2869,
+          "inc": -2.0843
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": -9.3282,
+          "a36": -13.7922,
+          "a60": -4.003,
+          "inc": -4.2741
         },
         "smll": {
           "a12": 21.9281,
@@ -1073,8 +1073,8 @@
       "cagr60": 14.536264160160052,
       "cagrInception": 22.153469161666695,
       "ibovCagrInception": 13.3589,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 9.7543,
+      "alphaVsCdi": 12.3991,
       "alphaVsIbov": 8.7946,
       "error": false,
       "alphas": {
@@ -1091,16 +1091,16 @@
           "inc": 7.3039
         },
         "sp_dolar": {
-          "a12": -0.6125,
-          "a36": -1.9045,
-          "a60": 3.5527,
-          "inc": null
+          "a12": -0.1016,
+          "a36": -1.7429,
+          "a60": 3.7139,
+          "inc": 1.6022
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": -8.3187,
+          "a36": -4.9416,
+          "a60": -5.576,
+          "inc": -1.2955
         },
         "smll": {
           "a12": 22.9376,
@@ -1136,8 +1136,8 @@
       "cagr60": 12.821950681525184,
       "cagrInception": 20.2313101262638,
       "ibovCagrInception": 10.8637,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 10.0376,
+      "alphaVsCdi": 10.1937,
       "alphaVsIbov": 9.3676,
       "error": false,
       "alphas": {
@@ -1154,16 +1154,16 @@
           "inc": 4.2549
         },
         "sp_dolar": {
-          "a12": 0.1411,
-          "a36": -21.1333,
-          "a60": 1.8384,
-          "inc": null
+          "a12": 0.652,
+          "a36": -20.9717,
+          "a60": 1.9996,
+          "inc": -4.9848
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": -7.5651,
+          "a36": -24.1704,
+          "a60": -7.2903,
+          "inc": -4.8533
         },
         "smll": {
           "a12": 23.6912,
@@ -1199,8 +1199,8 @@
       "cagr60": 24.768996989381662,
       "cagrInception": 17.410351868262474,
       "ibovCagrInception": 9.6743,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 10.0983,
+      "alphaVsCdi": 7.312,
       "alphaVsIbov": 7.7361,
       "error": false,
       "alphas": {
@@ -1217,16 +1217,16 @@
           "inc": 2.2184
         },
         "sp_dolar": {
-          "a12": 16.1417,
-          "a36": 1.8627,
-          "a60": 13.7854,
-          "inc": null
+          "a12": 16.6526,
+          "a36": 2.0242,
+          "a60": 13.9466,
+          "inc": -6.2835
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": 8.4355,
+          "a36": -1.1744,
+          "a60": 4.6567,
+          "inc": -6.7719
         },
         "smll": {
           "a12": 39.6918,
@@ -1262,8 +1262,8 @@
       "cagr60": null,
       "cagrInception": 28.554812837212484,
       "ibovCagrInception": 12.7778,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 13.0485,
+      "alphaVsCdi": 15.5063,
       "alphaVsIbov": 15.777,
       "error": false,
       "alphas": {
@@ -1280,16 +1280,16 @@
           "inc": 9.2945
         },
         "sp_dolar": {
-          "a12": 5.6831,
-          "a36": 1.8676,
+          "a12": 6.194,
+          "a36": 2.0291,
           "a60": null,
-          "inc": null
+          "inc": 7.1766
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
+          "a12": -2.023,
+          "a36": -1.1695,
           "a60": null,
-          "inc": null
+          "inc": -0.2494
         },
         "smll": {
           "a12": 29.2332,
@@ -1325,8 +1325,8 @@
       "cagr60": 17.967596520264962,
       "cagrInception": 13.560601110904091,
       "ibovCagrInception": 7.2743,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 9.953,
+      "alphaVsCdi": 3.6076,
       "alphaVsIbov": 6.2863,
       "error": false,
       "alphas": {
@@ -1343,16 +1343,16 @@
           "inc": 0.6124
         },
         "sp_dolar": {
-          "a12": 3.27,
-          "a36": -6.3414,
-          "a60": 6.984,
-          "inc": null
+          "a12": 3.7809,
+          "a36": -6.1799,
+          "a60": 7.1452,
+          "inc": -8.0488
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": -4.4361,
+          "a36": -9.3785,
+          "a60": -2.1447,
+          "inc": -8.4243
         },
         "smll": {
           "a12": 26.8201,
@@ -1388,8 +1388,8 @@
       "cagr60": null,
       "cagrInception": 20.89197347641396,
       "ibovCagrInception": 10.2431,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 13.0782,
+      "alphaVsCdi": 7.8138,
       "alphaVsIbov": 10.6489,
       "error": false,
       "alphas": {
@@ -1406,16 +1406,16 @@
           "inc": 3.6148
         },
         "sp_dolar": {
-          "a12": -3.6817,
-          "a36": -6.198,
+          "a12": -3.1708,
+          "a36": -6.0365,
           "a60": null,
-          "inc": null
+          "inc": 1.1377
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
+          "a12": -11.3878,
+          "a36": -9.2351,
           "a60": null,
-          "inc": null
+          "inc": -6.0494
         },
         "smll": {
           "a12": 19.8684,
@@ -1451,8 +1451,8 @@
       "cagr60": null,
       "cagrInception": 14.770513566386011,
       "ibovCagrInception": 11.7085,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 12.9328,
+      "alphaVsCdi": 1.8377,
       "alphaVsIbov": 3.062,
       "error": false,
       "alphas": {
@@ -1469,16 +1469,16 @@
           "inc": -5.1666
         },
         "sp_dolar": {
-          "a12": -0.7863,
-          "a36": -9.5753,
+          "a12": -0.2754,
+          "a36": -9.4138,
           "a60": null,
-          "inc": null
+          "inc": -9.8382
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
+          "a12": -8.4924,
+          "a36": -12.6124,
           "a60": null,
-          "inc": null
+          "inc": -14.7447
         },
         "smll": {
           "a12": 22.7638,
@@ -1514,8 +1514,8 @@
       "cagr60": null,
       "cagrInception": 20.236080533434887,
       "ibovCagrInception": 10.1782,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 13.0685,
+      "alphaVsCdi": 7.1676,
       "alphaVsIbov": 10.0579,
       "error": false,
       "alphas": {
@@ -1532,16 +1532,16 @@
           "inc": 2.841
         },
         "sp_dolar": {
-          "a12": -4.8399,
-          "a36": -3.7039,
+          "a12": -4.329,
+          "a36": -3.5424,
           "a60": null,
-          "inc": null
+          "inc": 0.8536
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
+          "a12": -12.5461,
+          "a36": -6.741,
           "a60": null,
-          "inc": null
+          "inc": -6.615
         },
         "smll": {
           "a12": 18.7102,
@@ -1577,8 +1577,8 @@
       "cagr60": 13.90144401147051,
       "cagrInception": 13.767053227241078,
       "ibovCagrInception": 7.8966,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 9.633,
+      "alphaVsCdi": 4.1341,
       "alphaVsIbov": 5.8705,
       "error": false,
       "alphas": {
@@ -1595,16 +1595,16 @@
           "inc": -1.2341
         },
         "sp_dolar": {
-          "a12": -6.0184,
-          "a36": -11.7738,
-          "a60": 2.9179,
-          "inc": null
+          "a12": -5.5075,
+          "a36": -11.6123,
+          "a60": 3.0791,
+          "inc": -7.1003
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": -13.7245,
+          "a36": -14.8109,
+          "a60": -6.2108,
+          "inc": -8.5403
         },
         "smll": {
           "a12": 17.5317,
@@ -1640,8 +1640,8 @@
       "cagr60": 15.117146160169593,
       "cagrInception": 13.986420888707784,
       "ibovCagrInception": 5.8965,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 11.4752,
+      "alphaVsCdi": 2.5112,
       "alphaVsIbov": 8.09,
       "error": false,
       "alphas": {
@@ -1658,16 +1658,16 @@
           "inc": -2.6753
         },
         "sp_dolar": {
-          "a12": 4.7093,
-          "a36": -9.921,
-          "a60": 4.1336,
-          "inc": null
+          "a12": 5.2202,
+          "a36": -9.7595,
+          "a60": 4.2948,
+          "inc": -3.2961
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": -2.9968,
+          "a36": -12.9581,
+          "a60": -4.9951,
+          "inc": -11.1219
         },
         "smll": {
           "a12": 28.2594,
@@ -1703,8 +1703,8 @@
       "cagr60": 15.250984289189606,
       "cagrInception": 11.520552912357696,
       "ibovCagrInception": 7.8966,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 9.633,
+      "alphaVsCdi": 1.8876,
       "alphaVsIbov": 3.624,
       "error": false,
       "alphas": {
@@ -1721,16 +1721,16 @@
           "inc": 8.5809
         },
         "sp_dolar": {
-          "a12": -14.467,
-          "a36": -15.8719,
-          "a60": 4.2674,
-          "inc": null
+          "a12": -13.9561,
+          "a36": -15.7104,
+          "a60": 4.4286,
+          "inc": 2.844
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": -22.1732,
+          "a36": -18.909,
+          "a60": -4.8613,
+          "inc": 0.9456
         },
         "smll": {
           "a12": 9.0831,
@@ -1766,8 +1766,8 @@
       "cagr60": null,
       "cagrInception": 13.92866250293725,
       "ibovCagrInception": 11.7085,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 12.9328,
+      "alphaVsCdi": 0.9958,
       "alphaVsIbov": 2.2201,
       "error": false,
       "alphas": {
@@ -1784,16 +1784,16 @@
           "inc": -6.0085
         },
         "sp_dolar": {
-          "a12": 1.3527,
-          "a36": -9.9678,
+          "a12": 1.8636,
+          "a36": -9.8063,
           "a60": null,
-          "inc": null
+          "inc": -10.68
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
+          "a12": -6.3534,
+          "a36": -13.0049,
           "a60": null,
-          "inc": null
+          "inc": -15.5866
         },
         "smll": {
           "a12": 24.9028,
@@ -1829,8 +1829,8 @@
       "cagr60": null,
       "cagrInception": 13.98511759099559,
       "ibovCagrInception": 9.8472,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 12.9606,
+      "alphaVsCdi": 1.0245,
       "alphaVsIbov": 4.1379,
       "error": false,
       "alphas": {
@@ -1847,16 +1847,16 @@
           "inc": -2.7711
         },
         "sp_dolar": {
-          "a12": 3.1305,
-          "a36": -9.7717,
+          "a12": 3.6414,
+          "a36": -9.6102,
           "a60": null,
-          "inc": null
+          "inc": -8.7992
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
+          "a12": -4.5756,
+          "a36": -12.8088,
           "a60": null,
-          "inc": null
+          "inc": -12.0889
         },
         "smll": {
           "a12": 26.6806,
@@ -1892,8 +1892,8 @@
       "cagr60": null,
       "cagrInception": 11.421306902937944,
       "ibovCagrInception": 9.2123,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 12.9916,
+      "alphaVsCdi": -1.5703,
       "alphaVsIbov": 2.209,
       "error": false,
       "alphas": {
@@ -1910,16 +1910,16 @@
           "inc": -7.1486
         },
         "sp_dolar": {
-          "a12": -6.394,
-          "a36": -12.2822,
+          "a12": -5.8831,
+          "a36": -12.1207,
           "a60": null,
-          "inc": null
+          "inc": -12.6099
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
+          "a12": -14.1002,
+          "a36": -15.3193,
           "a60": null,
-          "inc": null
+          "inc": -16.7282
         },
         "smll": {
           "a12": 17.1561,
@@ -1973,15 +1973,15 @@
           "inc": null
         },
         "sp_dolar": {
-          "a12": -7.1484,
-          "a36": -14.065,
-          "a60": -0.032,
+          "a12": -6.6375,
+          "a36": -13.9035,
+          "a60": 0.1292,
           "inc": null
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
+          "a12": -14.8545,
+          "a36": -17.1021,
+          "a60": -9.1607,
           "inc": null
         },
         "smll": {
@@ -2018,8 +2018,8 @@
       "cagr60": 13.59592923473163,
       "cagrInception": 11.51754588724132,
       "ibovCagrInception": 6.8176,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 9.8411,
+      "alphaVsCdi": 1.6764,
       "alphaVsIbov": 4.7,
       "error": false,
       "alphas": {
@@ -2036,16 +2036,16 @@
           "inc": -2.8065
         },
         "sp_dolar": {
-          "a12": -4.7486,
-          "a36": -9.9031,
-          "a60": 2.6123,
-          "inc": null
+          "a12": -4.2377,
+          "a36": -9.7416,
+          "a60": 2.7736,
+          "inc": -12.158
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
-          "a60": null,
-          "inc": null
+          "a12": -12.4548,
+          "a36": -12.9402,
+          "a60": -6.5163,
+          "inc": -11.8539
         },
         "smll": {
           "a12": 18.8015,
@@ -2081,8 +2081,8 @@
       "cagr60": null,
       "cagrInception": 15.75680605628138,
       "ibovCagrInception": 11.9452,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 12.9377,
+      "alphaVsCdi": 2.8191,
       "alphaVsIbov": 3.8116,
       "error": false,
       "alphas": {
@@ -2099,16 +2099,16 @@
           "inc": -4.0631
         },
         "sp_dolar": {
-          "a12": -0.5688,
-          "a36": -5.5226,
+          "a12": -0.058,
+          "a36": -5.3611,
           "a60": null,
-          "inc": null
+          "inc": -8.4225
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
+          "a12": -8.275,
+          "a36": -8.5597,
           "a60": null,
-          "inc": null
+          "inc": -13.6367
         },
         "smll": {
           "a12": 22.9813,
@@ -2144,8 +2144,8 @@
       "cagr60": null,
       "cagrInception": 19.274150393691848,
       "ibovCagrInception": 13.1134,
-      "cdiCagrInception": null,
-      "alphaVsCdi": null,
+      "cdiCagrInception": 12.9589,
+      "alphaVsCdi": 6.3152,
       "alphaVsIbov": 6.1607,
       "error": false,
       "alphas": {
@@ -2162,16 +2162,16 @@
           "inc": -2.0826
         },
         "sp_dolar": {
-          "a12": -1.8522,
-          "a36": -6.3706,
+          "a12": -1.3413,
+          "a36": -6.2091,
           "a60": null,
-          "inc": null
+          "inc": -6.5477
         },
         "sp_brl": {
-          "a12": null,
-          "a36": null,
+          "a12": -9.5583,
+          "a36": -9.4077,
           "a60": null,
-          "inc": null
+          "inc": -11.8271
         },
         "smll": {
           "a12": 21.6979,
