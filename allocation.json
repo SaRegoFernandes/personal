@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:13:05.474784+00:00",
+  "generatedAt": "2027-01-01T21:04:29.394707+00:00",
   "asof": "2026-12-30",
   "carteira_total": 450000.0,
   "caixa": 90000.0,
@@ -299,7 +299,7 @@
   "decay_flags": [
     {
       "level": "baixo",
-      "msg": "Ártica: alfa 60m vs IBOV +1.3pp — positivo mas fino; acompanhar. (vs CDI -1.5pp — ciclo de juros, não skill)"
+      "msg": "Ártica: alfa 60m vs IBOV +1.3pp — positivo mas fino; acompanhar. (vs CDI -1.7pp — ciclo de juros, não skill)"
     }
   ]
 }
