@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T22:50:54.037833+00:00",
+  "generatedAt": "2027-01-01T01:04:03.244422+00:00",
   "anchorDate": "2026-12-29",
   "ibov": {
     "cagr12": 4.8229943921021645,
@@ -42,7 +42,7 @@
   "ntnb": {
     "ntnb_rate_long": 7.3032,
     "ntnb_rate_mid": 7.2777,
-    "ntnb_fetched_at": "2026-12-31T22:42:27.566188+00:00",
+    "ntnb_fetched_at": "2027-01-01T00:58:14.484048+00:00",
     "ntnb_titles": [
       {
         "nome": "NTN-B",
@@ -118,7 +118,7 @@
     "ntnb_source": "anbima"
   },
   "ipca_focus": {
-    "ipca_12m": 5.21,
+    "ipca_12m": 5.38,
     "ipca_longo_prazo": 3.95,
     "ipca_fetched_at": "2026-12-24",
     "ipca_source": "focus"
